@@ -7,7 +7,7 @@ export default function Hero() {
       <div className=" h-120 relative">
         <img
           className="object-cover h-full w-screen"
-          src="https://www.pexels.com/photo/colleagues-in-a-meeting-8070723/"
+          src="https://fellow.app/wp-content/uploads/2021/11/client-meetings-1.jpg"
           alt="hero image"
         />
         <div className="flex absolute  top-20 items-center justify-between  gap-10  text-white w-full ">
