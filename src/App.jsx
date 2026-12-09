@@ -1,5 +1,6 @@
 import "./App.css";
 import Hero from "./components/Hero";
+import BottomSection from "./components/BottomSection";
 
 import Navbar from "./components/Navbar";
 function App() {
@@ -8,7 +9,7 @@ function App() {
       <div>
         <Navbar />
         <Hero />
-       
+        <BottomSection />
       </div>
     </section>
   );
