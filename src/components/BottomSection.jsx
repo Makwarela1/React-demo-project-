@@ -1,7 +1,7 @@
 import React from "react";
 export default function BottomSection() {
     return (
-        <div className="flex h-fill justify-center ">
+        <div className="flex h-fill justify-center">
             <div className=" mt-20 w-150  ">
                 <h1 className="font-bold text-5xl pt-5"> <span className="underline decoration-green-400 decoration-8 underline-offset-20 "> We </span> are FNC </h1><br></br><br></br>
                 Quisquam, quod. Lorem ipsum dolor sit amet consectetur
