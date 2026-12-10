@@ -1,3 +1,4 @@
+import Transactions from "../UI/Transactions";
 function Toggle() {
   return (
     <>
@@ -42,6 +43,30 @@ function Toggle() {
 
         <div className="border relative z-10 mt-[-13rem] mx-5 h-63 rounded-3xl bg-linear-to-r from-fuchsia-600 to-blue-500"></div>
       </section>
+      <div className = "flex flex-col gap-4 realtive z-30 -mt-70">
+        <Transactions
+          icon="path/to/icon1.png"
+          imgText = "Food"
+          heading = "Food"
+          subicon = "path/to/subicon1.png"
+          text = "Grocery shopping"
+          price = "$50.00"
+          alt = "Food"
+        />
+
+                <Transactions
+          icon="path/to/icon1.png"
+          imgText = "Food"
+          heading = "Food"
+          subicon = "path/to/subicon1.png"
+          text = "Grocery shopping"
+          price = "$50.00"
+          alt = "Food"
+        />
+
+        
+      </div>
+
     </>
   );
 }
