@@ -1,7 +1,7 @@
 import react from "react";
 import bell from "../assets/images/bell.png";
 import maginify from "../assets/images/magnifying-glass.png";
-export default function HealthCareNavBar() {
+export default function HealthCareNavBar({alt, description, image}) {
   return (
     <div className="w-screen min-h-dvh bg-gray-100 pt-2">
       <div className="flex justify-between  h-15  mx-2 ">
@@ -19,11 +19,12 @@ export default function HealthCareNavBar() {
           className="h-8 w-8 mt-2 mr-2 rounded-full bg-white "
         ></img>
       </div>
+
       <p className="text-xl font-bold ml-5 mt-8">
         {" "}
         Health solution <br></br> made simple &#129489;
       </p>
-      <div className="border h-15 mx-3 mt-2 mx-4 rounded bg-white flex">
+      <div className=" h-15 mx-3 mt-2 mx-4 rounded bg-white flex">
         <img
           src={maginify}
           alt="magnifying glass"
@@ -37,6 +38,7 @@ export default function HealthCareNavBar() {
         ></img>
       </div>
       <h3 className="mt-3 font-bold ml-5"> Upcoming Schedule </h3>
+
 
       <div className="h-30 bg-blue-500 rounded-xl mx-5 pt-2 ">
         <div className="flex">
@@ -58,6 +60,8 @@ export default function HealthCareNavBar() {
             ></img>
           </div>
           </div>
+
+
           <div className="mt-2 mx-2 flex justify-between text-white mt-10">
             <div className = "flex">
                <img src = "https://img.icons8.com/?size=100&id=7rJEY44TLTcQ&format=png&color=000000" alt = "calender" className = "h-4 w-4"></img>
@@ -67,9 +71,17 @@ export default function HealthCareNavBar() {
                <img src= "https://img.icons8.com/?size=100&id=423&format=png&color=000000" alt = "clock" className = "h-4 w-4 "></img>
                <p className = "text-sm pl-2"> 10:00-13:00</p> 
             </div>
-
           </div>
         </div>
+
+        <div className = "flex justify-between mt-5">
+        <p className = " font-bold ml-2">Doctors speciality</p> 
+        <p className = "bg-white text-zinc-500 mr-2 px-2 rounded-xl"> See all </p>
+        </div>
+
+        <div className = "border mt" >
+            
+          </div>
       </div>
    
   );
