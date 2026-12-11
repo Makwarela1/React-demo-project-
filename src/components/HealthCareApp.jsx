@@ -58,14 +58,14 @@ export default function HealthCareNavBar() {
             ></img>
           </div>
           </div>
-          <div className="mt-2 mx-2 flex justify-between text-white">
-            <div>
-               <img></img>
-               <p> November 30:2026</p> 
+          <div className="mt-2 mx-2 flex justify-between text-white mt-10">
+            <div className = "flex">
+               <img src = "https://img.icons8.com/?size=100&id=7rJEY44TLTcQ&format=png&color=000000" alt = "calender" className = "h-4 w-4"></img>
+               <p className = "text-sm pl-2"> November 30:2026</p> 
             </div>
-            <div>
-               <img></img>
-               <p> 10:00-13:00</p> 
+            <div className = "flex">
+               <img src= "https://img.icons8.com/?size=100&id=423&format=png&color=000000" alt = "clock" className = "h-4 w-4 "></img>
+               <p className = "text-sm pl-2"> 10:00-13:00</p> 
             </div>
 
           </div>
