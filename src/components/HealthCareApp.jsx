@@ -1,5 +1,6 @@
 import react from 'react'; 
 import bell from '../assets/images/bell.png';
+import maginify from '../assets/images/magnifying-glass.png'
  export default function HealthCareNavBar() {
     return (
       <div className = "w-screen min-h-dvh bg-gray-100 pt-2"> 
@@ -9,7 +10,11 @@ import bell from '../assets/images/bell.png';
          <img src = {bell} alt = "bell icon" className = "h-8 w-8 mt-2 mr-2 rounded-full bg-white "></img>
       </div>
          <p className = "text-xl font-bold ml-5 mt-8"> Health solution <br></br> made simple  &#129489;</p> 
-              
+         <div className = "border h-15 mx-3 mt-2 mx-4 rounded bg-white flex" > 
+            <img src = {maginify} alt = "magnifying glass" className = "h-6 w-6 mt-4"></img>
+            <input type = "text" placeholder= "health packages"></input>
+            <img src = "https://img.icons8.com/?size=100&id=XYLSWi4rljZe&format=png&color=000000" alt = "filter control" className = "h-10 w-20 rounded-xl mr-2 mt-2 bg-gray-100 px-2 py-2 border"></img>
+         </div>     
       </div>
         
     );
