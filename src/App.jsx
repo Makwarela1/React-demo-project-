@@ -6,6 +6,7 @@ import Navbar from "./components/Navbar";
 import Card from "./UI/Card";
 import Toggle from "./components/Toggle";
 import Transactions from "./UI/Transactions";
+import HealthCareApp from "./components/HealthCareApp";
 function App() {
   return (
     <section >         
@@ -21,7 +22,8 @@ function App() {
         </div> 
         </div>
         */}
-        <Toggle/>
+        {/* <Toggle/> */}
+        <HealthCareApp/>
     </section>
   );
 }
