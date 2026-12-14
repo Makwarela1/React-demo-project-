@@ -6,7 +6,12 @@ import Navbar from "./components/Navbar";
 import Card from "./UI/Card";
 import Toggle from "./components/Toggle";
 import Transactions from "./UI/Transactions";
-import HealthCareApp from "./components/HealthCareApp";
+import HealthCareApp from "./components/HealthCareApp"; 
+import NavBar from "./components/HealthCareApp/NavBar";
+import SearchBar from "./components/HealthCareApp/SearchBar";
+import DoctorSpeciality from "./components/HealthCareApp/DoctorSpeciality";
+import UpcomingSchedule from "./components/HealthCareApp/UpcomingSchedule";
+
 function App() {
   return (
     <section >         
@@ -23,9 +28,19 @@ function App() {
         </div>
         */}
         {/* <Toggle/> */}
-        <HealthCareApp/>
         
-        
+        <div className = "w-screen min-h-dvh bg-gray-100 pt-2">
+          <div className = "px-5">
+            <NavBar/> 
+            <p className = "text-xl font-bold mt-8">
+              Health solution <br/> made simple &#129489;
+            </p>
+            <SearchBar/>
+            <UpcomingSchedule/>
+            <DoctorSpeciality/>
+          </div>
+
+        </div>
     </section>
   );
 }
