@@ -1,5 +1,5 @@
 import React from "react";
-import bell from "../assets/images/bell.png";
+import bell from "../../assets/images/bell.png";
 
 export default function HealthCareNavBar() {
   return (

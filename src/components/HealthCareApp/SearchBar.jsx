@@ -1,9 +1,9 @@
 import React from "react";
-import maginify from "../assets/images/magnifying-glass.png";
+import maginify from "../../assets/images/magnifying-glass.png";
 
 export default function HealthCareSearchBar() {
   return (
-    <div className="h-15 mx-3 mt-2 rounded bg-white flex">
+    <div className="h-15 mt-2 rounded-xl bg-white flex">
       <img
         src={maginify}
         alt="magnifying glass"

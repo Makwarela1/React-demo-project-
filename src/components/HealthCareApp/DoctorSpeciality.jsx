@@ -7,12 +7,12 @@ export default function HealthCareDoctorSpeciality() {
           Doctors speciality
         </p>
 
-        <p className="bg-white text-zinc-500 mr-2 px-2 rounded-xl">
+        <p className="bg-white text-zinc-500 px-2 rounded-xl">
           See all
         </p>
       </div>
 
-      <div className="mt-2 mx-3 grid grid-cols-4 gap-4 px-2 py-2 rounded-xl bg-white">
+      <div className="mt-2 grid grid-cols-4 gap-2 px-2 py-2 rounded-xl bg-white">
 
         <div>
           <img
