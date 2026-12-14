@@ -36,6 +36,7 @@ export default function HealthCareNavBar({ alt, description, image }) {
           alt="filter control"
           className="h-10 w-20 rounded-xl mr-2 mt-2 bg-gray-100 px-2 py-2 border"
         ></img>
+        
       </div>
       <h3 className="mt-3 font-bold ml-5"> Upcoming Schedule </h3>
 
