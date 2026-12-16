@@ -11,6 +11,7 @@ import NavBar from "./components/HealthCareApp/NavBar";
 import SearchBar from "./components/HealthCareApp/SearchBar";
 import DoctorSpeciality from "./components/HealthCareApp/DoctorSpeciality";
 import UpcomingSchedule from "./components/HealthCareApp/UpcomingSchedule";
+import PaginationDots from "./components/HealthCareApp/PaginationDots";
 
 function App() {
   return (
@@ -38,6 +39,7 @@ function App() {
             <SearchBar/>
             <UpcomingSchedule/>
             <DoctorSpeciality/>
+            <PaginationDots/>
           </div>
 
         </div>
